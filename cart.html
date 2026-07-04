@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BOOKSTORE | Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<div id="successModal" class="success-modal">
+
+    <div class="success-box">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>Order Completed!</h2>
+
+        <p>
+            Thank you for your purchase.
+            Your order has been placed successfully.
+        </p>
+
+        <button id="closeSuccess">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</div>
+
+<body>
+
+<div class="page">
+
+<div class="wrapper">
+
+<header>
+
+<div class="logo">
+
+BOOKSTORE
+
+</div>
+
+<nav>
+
+<a href="index.html">HOME</a>
+
+<a href="catalog.html">CATALOG</a>
+
+<a href="authors.html">AUTHORS</a>
+
+<a href="contact.html">CONTACT</a>
+
+<a class="active" href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+</a>
+
+</nav>
+
+</header>
+
+<section class="page-title">
+
+<h1>
+
+SHOPPING CART
+
+</h1>
+
+<p>
+
+Review the books you have added to your cart.
+
+</p>
+
+</section>
+
+<section class="cart-container">
+
+<div id="cartItems">
+
+<!-- JavaScript buranı dolduracaq -->
+
+</div>
+
+<div class="cart-summary">
+
+<h2>
+
+Order Summary
+
+</h2>
+
+<div class="summary-row">
+
+<span>Total Books</span>
+
+<span id="totalBooks">
+
+0
+
+</span>
+
+</div>
+
+<div class="summary-row">
+
+<span>Total Price</span>
+
+<span id="totalPrice">
+
+$0
+
+</span>
+
+</div>
+
+<button id="checkoutBtn">
+
+Checkout
+
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 BookVerse. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

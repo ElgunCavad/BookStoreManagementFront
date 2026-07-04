@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BOOKSTORE | Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="wrapper">
+
+<header>
+
+<div class="logo">
+
+BOOKSTORE
+
+</div>
+
+<nav>
+
+<a href="index.html">HOME</a>
+
+<a class="active" href="catalog.html">CATALOG</a>
+
+<a href="authors.html">AUTHORS</a>
+
+<a href="contact.html">CONTACT</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+
+CATALOG
+
+</h1>
+
+</div>
+
+<div class="hero-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="SEARCH BOOK">
+
+</div>
+
+<p>
+
+Explore our collection of programming,
+science, business and history books.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="categories">
+
+<button class="category active-category">
+
+ALL
+
+</button>
+
+<button class="category">
+
+PROGRAMMING
+
+</button>
+
+<button class="category">
+
+BUSINESS
+
+</button>
+
+<button class="category">
+
+SCIENCE
+
+</button>
+
+<button class="category">
+
+HISTORY
+
+</button>
+
+<button class="category">
+
+SELF GROWTH
+
+</button>
+
+<button id="sortBtn">
+
+FILTERS
+
+<i class="fa-solid fa-sliders"></i>
+
+</button>
+
+</section>
+
+<section
+class="books"
+id="booksContainer">
+
+</section>
+
+</div>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="modal">
+
+<div class="modal-content">
+
+<span class="close">
+
+&times;
+
+</span>
+
+<img
+id="modalImage"
+src=""
+alt="Book">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalCategory"></p>
+
+<h3 id="modalPrice"></h3>
+
+<button id="modalCart">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Notification -->
+
+<div id="notification">
+
+Book added successfully.
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
